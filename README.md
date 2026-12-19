@@ -156,11 +156,12 @@ Data models expressed in JSON Structure.
 - [Aqua Security Api User Structure](https://apis.io/json-structure/aqua-security/aqua-security-api-user-structure/)
 - [Aqua Security Api Vulnerability Counts Structure](https://apis.io/json-structure/aqua-security/aqua-security-api-vulnerability-counts-structure/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Aqua Security Api Context](https://apis.io/jsonld/aqua-security/aqua-security-api-context/)
+- [Aqua Security Context](https://apis.io/jsonld/aqua-security/aqua-security-context/)
 
 #### Vocabulary (1)
 
@@ -207,11 +208,12 @@ Postman and Open Collection request collections.
 - [Aqua Security REST Authentication Registries API](https://apis.io/collections/aqua-security/postman-aqua-security-registries-api/)
 - [Aqua Security REST Authentication Users API](https://apis.io/collections/aqua-security/postman-aqua-security-users-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Aqua Security — jsonschema rules](https://apis.io/rules/aqua-security/aqua-security-jsonschema-spectral-rules/)
+- [Aqua Security API Rules](https://apis.io/rules/aqua-security/aqua-security-rules/)
 - [Aqua Security API Rules](https://apis.io/rules/aqua-security/aqua-security-spectral-rules/)
 
 #### Security (3)
@@ -249,25 +251,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.aquasec.com/aqua-cloud/)
 - [Support](https://support.aquasec.com/)
 - [Blog](https://www.aquasec.com/blog/)
-- [Terms of service](https://www.aquasec.com/aqua-cloud/terms-of-service/)
-- [Privacy policy](https://www.aquasec.com/privacy-policy/)
+- [Terms of service](https://www.aquasec.com/terms-of-use/)
+- [Privacy policy](https://www.aquasec.com/privacy/)
 - [GitHub](https://github.com/aquasecurity)
 - [Status](https://status.aquasec.com/)
 
 ## API Evangelist rating
 
-**Kin Score 40.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 61.7 |
-| Contract quality | 26.2 |
+| Discoverability | 68.3 |
+| Contract quality | 30.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 50.0 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 27.4 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 33.2** — agent-ready
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -277,7 +279,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -292,6 +294,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
